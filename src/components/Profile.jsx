@@ -5,7 +5,6 @@ export default function Profile() {
   const { profile } = t
 
   const infoRows = [
-    { label: profile.birthDateLabel, value: profile.birthDate },
     { label: profile.cityLabel, value: profile.city },
     { label: profile.educationLabel, value: profile.education },
     { label: profile.roleLabel, value: profile.role },
