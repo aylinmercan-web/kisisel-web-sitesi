@@ -27,10 +27,10 @@ export default function Hero() {
             <a href="#contact" onClick={(e) => { e.preventDefault(); document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' }) }} className="btn-primary">
               {hero.ctaHire}
             </a>
-            <a href="https://github.com/" target="_blank" rel="noreferrer" className="btn-outline">
+            <a href="https://github.com/aylinmercan-web" target="_blank" rel="noreferrer" className="btn-outline">
               <GithubIcon /> {hero.ctaGithub}
             </a>
-            <a href="https://linkedin.com/" target="_blank" rel="noreferrer" className="btn-outline">
+            <a href="https://www.linkedin.com/in/aylin-mercan-7ab5a9249/" target="_blank" rel="noreferrer" className="btn-outline">
               <LinkedinIcon /> {hero.ctaLinkedin}
             </a>
           </div>

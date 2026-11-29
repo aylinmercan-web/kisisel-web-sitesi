@@ -65,10 +65,10 @@ export default function Contact() {
 
           <div className="flex items-center gap-5 text-sm text-ink dark:text-gray-200">
             <a href="#" className="hover:text-primary transition-colors">{contact.blog}</a>
-            <a href="https://github.com/" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 hover:text-primary transition-colors">
+            <a href="https://github.com/aylinmercan-web" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 hover:text-primary transition-colors">
               <GithubIcon className="h-4 w-4" /> {contact.github}
             </a>
-            <a href="https://linkedin.com/" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 hover:text-primary transition-colors">
+            <a href="https://www.linkedin.com/in/aylin-mercan-7ab5a9249/" target="_blank" rel="noreferrer" className="flex items-center gap-1.5 hover:text-primary transition-colors">
               <LinkedinIcon className="h-4 w-4" /> {contact.linkedin}
             </a>
           </div>
