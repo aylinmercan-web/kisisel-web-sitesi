@@ -9,9 +9,9 @@
     },
     "hero": {
       "badge": "Aylin Mercan",
-      "titleLine1": "Sade Tasarım,",
-      "titleLine2": "Güçlü Kod.",
-      "description": "Merhaba, ben Aylin. JavaScript ve React alanında kendimi geliştiriyorum. Bu projede yeniden kullanılabilir componentler geliştirerek veri akışı ve responsive tasarım prensiplerini uyguladım.",
+      "titleLine1": "Sağlam Backend,",
+      "titleLine2": "Akıllı Sistemler.",
+      "description": "Merhaba, ben Aylin. Java, Spring Boot ve SQL ile backend geliştiriyorum ve bu temelle yapay zekâ alanında ilerliyorum. AI agent çıktılarını değerlendiriyor, güvenilir ve doğru çalışan AI sistemleri geliştirmeyi öğreniyorum.",
       "ctaHire": "İletişime Geç",
       "ctaGithub": "Github",
       "ctaLinkedin": "Linkedin",
@@ -22,26 +22,46 @@
       "items": [
         {
           "id": 1,
-          "name": "HTML",
-          "description": "Semantik ve erişilebilir HTML yapıları kurarak içeriği anlamlı bir şekilde organize ediyorum."
+          "name": "Java",
+          "description": "Nesne yönelimli programlama (OOP) prensipleriyle temiz ve sürdürülebilir Java kodu yazıyorum."
         },
         {
           "id": 2,
-          "name": "CSS",
-          "description": "Flexbox, Grid ve Tailwind CSS ile responsive ve tutarlı arayüzler tasarlıyorum."
+          "name": "Spring Boot",
+          "description": "Spring Boot ile REST API'ler geliştiriyor, katmanlı mimariyle backend servisleri kuruyorum."
         },
         {
           "id": 3,
+          "name": "SQL",
+          "description": "İlişkisel veritabanları tasarlıyor, SQL sorgularıyla veri okuma, ekleme ve güncelleme işlemleri yapıyorum."
+        },
+        {
+          "id": 4,
+          "name": "AI Agent Değerlendirme",
+          "description": "AI agent çıktılarını kurallara göre puanlıyor, karşılaştırıyor ve hataları gerekçeleriyle raporluyorum."
+        },
+        {
+          "id": 5,
           "name": "JavaScript",
           "description": "ES6+ ile modern, okunabilir ve sürdürülebilir kod yazıyorum. Asenkron veri akışlarına hakimim."
         },
         {
-          "id": 4,
+          "id": 6,
           "name": "React.js",
           "description": "Component tabanlı, yeniden kullanılabilir arayüzler; Hooks, Context API ile state yönetimi kuruyorum."
         },
         {
-          "id": 5,
+          "id": 7,
+          "name": "HTML",
+          "description": "Semantik ve erişilebilir HTML yapıları kurarak içeriği anlamlı bir şekilde organize ediyorum."
+        },
+        {
+          "id": 8,
+          "name": "CSS",
+          "description": "Flexbox, Grid ve Tailwind CSS ile responsive ve tutarlı arayüzler tasarlıyorum."
+        },
+        {
+          "id": 9,
           "name": "Git",
           "description": "Git ile versiyon kontrolü yapıyor, değişiklikleri düzenli commit'lerle takip ediyorum."
         }
@@ -55,7 +75,7 @@
       "educationLabel": "Eğitim",
       "education": "Workintech, Full Stack Development, 2026",
       "roleLabel": "Tercih Ettiği Rol",
-      "role": "AI Developer, Backend (Java, Spring Boot)",
+      "role": "Backend Developer (Java, Spring Boot), AI Developer",
       "aboutMeTitle": "Hakkımda",
       "aboutMeParagraph1": "Yıldız Teknik Üniversitesi Mütercim Tercümanlık mezunuyum. Dil alanında edindiğim analitik düşünme ve hata analizi becerilerini yapay zekâ alanına taşıyorum. Workintech'te Java, Spring Boot, SQL ve React ile full-stack geliştirme eğitimimi tamamlıyorum. Aynı zamanda AI agent çıktılarını değerlendirme ve yapay zekâ ile makine öğrenmesi programlarına devam ediyorum.",
       "aboutMeParagraph2": "Hedefim, güvenilir ve doğru çalışan AI agent'lar geliştirmek ve test etmek. Sürekli öğrenmeye açık, detaya önem veren bir geliştiriciyim."
@@ -68,7 +88,11 @@
           "name": "Teknolojik Yemekler",
           "description": "Kullanıcıların pizza boyutu, hamur ve malzeme seçerek sipariş oluşturabildiği, sipariş özetini gösteren React uygulaması.",
           "image": "/screenshots/teknolojik-yemekler.jpg",
-          "tags": ["react", "react-router", "vite"],
+          "tags": [
+            "react",
+            "react-router",
+            "vite"
+          ],
           "github": "https://github.com/aylinmercan-web/teknolojik-yemekler",
           "live": "https://teknolojik-yemekler-sigma.vercel.app/"
         },
@@ -77,7 +101,11 @@
           "name": "Turkish with Aylin",
           "description": "Online Türkçe derslerim için yayında olan sitem. Blog, çekimleme alıştırması, kelime kartları, ders rezervasyon formu, karanlık mod ve e-kitap bölümü var. Kendi alan adıyla Cloudflare Pages'te yayında.",
           "image": "/screenshots/language-workshop.jpg",
-          "tags": ["react", "vite", "tailwind"],
+          "tags": [
+            "react",
+            "vite",
+            "tailwind"
+          ],
           "github": "https://github.com/aylinmercan-web/language-workshop",
           "live": "https://turkishwithaylin.com"
         },
@@ -86,7 +114,11 @@
           "name": "Book Store",
           "description": "Context API ile sepet ve ürün yönetimi yapılan, styled-components ile tasarlanmış kitap satış arayüzü.",
           "image": "/screenshots/book-store.jpg",
-          "tags": ["react", "context api", "styled-components"],
+          "tags": [
+            "react",
+            "context api",
+            "styled-components"
+          ],
           "github": "https://github.com/aylinmercan-web/book-store",
           "live": "https://book-store-wine-phi.vercel.app/"
         },
@@ -95,7 +127,11 @@
           "name": "Friends Database",
           "description": "Giriş yapan kullanıcının arkadaş listesini görüntüleyip yeni arkadaş ekleyebildiği, korumalı rotalarla kurulmuş React uygulaması.",
           "image": "/screenshots/friends-database.jpg",
-          "tags": ["react", "context api", "react-router"],
+          "tags": [
+            "react",
+            "context api",
+            "react-router"
+          ],
           "github": "https://github.com/aylinmercan-web/friends-database",
           "live": "https://friends-database-five.vercel.app/"
         },
@@ -104,7 +140,11 @@
           "name": "Favori Filmler Arşivi",
           "description": "Redux ile favori film listesi tutulan, Tailwind CSS ile tasarlanmış film arşivi uygulaması.",
           "image": "/screenshots/favori-filmler-arsivi.jpg",
-          "tags": ["react", "redux", "tailwind"],
+          "tags": [
+            "react",
+            "redux",
+            "tailwind"
+          ],
           "github": "https://github.com/aylinmercan-web/favori-filmler-arsivi",
           "live": "https://favori-filmler-arsivi.vercel.app/"
         },
@@ -113,7 +153,10 @@
           "name": "Filmler Sayfası",
           "description": "Film listesini gösterip detay sayfasına yönlendiren, React Router ile kurulmuş bir film uygulaması.",
           "image": "/screenshots/filmler-sayfasi.jpg",
-          "tags": ["react", "react-router"],
+          "tags": [
+            "react",
+            "react-router"
+          ],
           "github": "https://github.com/aylinmercan-web/filmler-sayfasi",
           "live": "https://filmler-sayfasi.vercel.app/"
         },
@@ -122,7 +165,10 @@
           "name": "Kapadokya Peri Bacaları",
           "description": "Kapadokya'yı ve peri bacalarını tanıtan, tamamen HTML ve CSS ile tasarlanmış çok bölümlü bir tanıtım sayfası.",
           "image": "/screenshots/kapadokya-peri-bacalari.jpg",
-          "tags": ["html", "css"],
+          "tags": [
+            "html",
+            "css"
+          ],
           "github": "https://github.com/aylinmercan-web/kapadokya-peri-bacalari",
           "live": "https://kapadokya-peri-bacalari.vercel.app/"
         },
@@ -131,7 +177,10 @@
           "name": "Food El Blog",
           "description": "Yemek tariflerini ve mutfak kültürünü paylaşan, HTML ve CSS ile hazırlanmış bir blog sayfası.",
           "image": "/screenshots/food-el-blog.jpg",
-          "tags": ["html", "css"],
+          "tags": [
+            "html",
+            "css"
+          ],
           "github": "https://github.com/aylinmercan-web/food-el-blog",
           "live": "https://food-el-blog-seven.vercel.app/"
         },
@@ -140,7 +189,10 @@
           "name": "Basit Hesap Makinesi",
           "description": "useReducer mantığını uygulamak için geliştirdiğim, dört işlem ve bellek (memory) fonksiyonlarını destekleyen bir hesap makinesi.",
           "image": "/screenshots/basit-hesap-makinesi.jpg",
-          "tags": ["react", "usereducer"],
+          "tags": [
+            "react",
+            "usereducer"
+          ],
           "github": "https://github.com/aylinmercan-web/basit-hesap-makinesi",
           "live": "https://basit-hesap-makinesi-chi.vercel.app/"
         }
@@ -174,9 +226,9 @@
     },
     "hero": {
       "badge": "Aylin Mercan",
-      "titleLine1": "Simple by design.",
-      "titleLine2": "Powerful by code.",
-      "description": "Hi, I'm Aylin. I'm developing myself in JavaScript and React. In this project, I applied data flow and responsive design principles by building reusable components.",
+      "titleLine1": "Solid backend.",
+      "titleLine2": "Smart systems.",
+      "description": "Hi, I'm Aylin. I build backends with Java, Spring Boot and SQL, and I'm growing into AI on that foundation. I evaluate AI agent outputs and I'm learning to build AI systems that are reliable and accurate.",
       "ctaHire": "Hire me",
       "ctaGithub": "Github",
       "ctaLinkedin": "Linkedin",
@@ -187,26 +239,46 @@
       "items": [
         {
           "id": 1,
-          "name": "HTML",
-          "description": "I build semantic, accessible HTML structures that organize content meaningfully."
+          "name": "Java",
+          "description": "I write clean, maintainable Java code using object-oriented programming (OOP) principles."
         },
         {
           "id": 2,
-          "name": "CSS",
-          "description": "I design responsive, consistent interfaces with Flexbox, Grid and Tailwind CSS."
+          "name": "Spring Boot",
+          "description": "I build REST APIs and backend services with Spring Boot using a layered architecture."
         },
         {
           "id": 3,
+          "name": "SQL",
+          "description": "I design relational databases and use SQL to read, insert and update data."
+        },
+        {
+          "id": 4,
+          "name": "AI Agent Evaluation",
+          "description": "I rate and compare AI agent outputs against guidelines and report errors with clear justifications."
+        },
+        {
+          "id": 5,
           "name": "JavaScript",
           "description": "I write modern, readable and maintainable code with ES6+. Comfortable with asynchronous data flows."
         },
         {
-          "id": 4,
+          "id": 6,
           "name": "React.js",
           "description": "I build component-based, reusable interfaces and manage state with Hooks and the Context API."
         },
         {
-          "id": 5,
+          "id": 7,
+          "name": "HTML",
+          "description": "I build semantic, accessible HTML structures that organize content meaningfully."
+        },
+        {
+          "id": 8,
+          "name": "CSS",
+          "description": "I design responsive, consistent interfaces with Flexbox, Grid and Tailwind CSS."
+        },
+        {
+          "id": 9,
           "name": "Git",
           "description": "I use Git for version control and track changes with clear, organized commits."
         }
@@ -220,7 +292,7 @@
       "educationLabel": "Education",
       "education": "Workintech, Full Stack Development, 2026",
       "roleLabel": "Preferred Role",
-      "role": "AI Developer, Backend (Java, Spring Boot)",
+      "role": "Backend Developer (Java, Spring Boot), AI Developer",
       "aboutMeTitle": "About Me",
       "aboutMeParagraph1": "I graduated in Translation and Interpreting from Yıldız Technical University. I'm bringing the analytical thinking and error-analysis skills I built in languages into AI. I'm completing full-stack training at Workintech in Java, Spring Boot, SQL and React, while also training in AI agent output evaluation and studying AI and machine learning.",
       "aboutMeParagraph2": "My goal is to build and test AI agents that are reliable and accurate. I'm a detail-oriented developer who is always learning."
@@ -233,7 +305,11 @@
           "name": "Teknolojik Yemekler",
           "description": "A React app where users build a pizza order by choosing size, dough and toppings, then see an order summary.",
           "image": "/screenshots/teknolojik-yemekler.jpg",
-          "tags": ["react", "react-router", "vite"],
+          "tags": [
+            "react",
+            "react-router",
+            "vite"
+          ],
           "github": "https://github.com/aylinmercan-web/teknolojik-yemekler",
           "live": "https://teknolojik-yemekler-sigma.vercel.app/"
         },
@@ -242,7 +318,11 @@
           "name": "Turkish with Aylin",
           "description": "The live website for my online Turkish lessons, with a blog, verb conjugation practice, flashcards, a booking form, dark mode and an e-book section. Deployed on Cloudflare Pages with a custom domain.",
           "image": "/screenshots/language-workshop.jpg",
-          "tags": ["react", "vite", "tailwind"],
+          "tags": [
+            "react",
+            "vite",
+            "tailwind"
+          ],
           "github": "https://github.com/aylinmercan-web/language-workshop",
           "live": "https://turkishwithaylin.com"
         },
@@ -251,7 +331,11 @@
           "name": "Book Store",
           "description": "A book store interface with cart and product state managed via Context API, styled with styled-components.",
           "image": "/screenshots/book-store.jpg",
-          "tags": ["react", "context api", "styled-components"],
+          "tags": [
+            "react",
+            "context api",
+            "styled-components"
+          ],
           "github": "https://github.com/aylinmercan-web/book-store",
           "live": "https://book-store-wine-phi.vercel.app/"
         },
@@ -260,7 +344,11 @@
           "name": "Friends Database",
           "description": "A React app where logged-in users view their friends list and add new friends, built with protected routes.",
           "image": "/screenshots/friends-database.jpg",
-          "tags": ["react", "context api", "react-router"],
+          "tags": [
+            "react",
+            "context api",
+            "react-router"
+          ],
           "github": "https://github.com/aylinmercan-web/friends-database",
           "live": "https://friends-database-five.vercel.app/"
         },
@@ -269,7 +357,11 @@
           "name": "Favorite Movies Archive",
           "description": "A movie archive app that keeps a favorites list with Redux, styled with Tailwind CSS.",
           "image": "/screenshots/favori-filmler-arsivi.jpg",
-          "tags": ["react", "redux", "tailwind"],
+          "tags": [
+            "react",
+            "redux",
+            "tailwind"
+          ],
           "github": "https://github.com/aylinmercan-web/favori-filmler-arsivi",
           "live": "https://favori-filmler-arsivi.vercel.app/"
         },
@@ -278,7 +370,10 @@
           "name": "Movies Page",
           "description": "A movies app that lists films and links through to a detail page, built with React Router.",
           "image": "/screenshots/filmler-sayfasi.jpg",
-          "tags": ["react", "react-router"],
+          "tags": [
+            "react",
+            "react-router"
+          ],
           "github": "https://github.com/aylinmercan-web/filmler-sayfasi",
           "live": "https://filmler-sayfasi.vercel.app/"
         },
@@ -287,7 +382,10 @@
           "name": "Cappadocia Fairy Chimneys",
           "description": "A multi-section landing page introducing Cappadocia and its fairy chimneys, built entirely with HTML and CSS.",
           "image": "/screenshots/kapadokya-peri-bacalari.jpg",
-          "tags": ["html", "css"],
+          "tags": [
+            "html",
+            "css"
+          ],
           "github": "https://github.com/aylinmercan-web/kapadokya-peri-bacalari",
           "live": "https://kapadokya-peri-bacalari.vercel.app/"
         },
@@ -296,7 +394,10 @@
           "name": "Food El Blog",
           "description": "A food blog page sharing recipes and food culture, built with HTML and CSS.",
           "image": "/screenshots/food-el-blog.jpg",
-          "tags": ["html", "css"],
+          "tags": [
+            "html",
+            "css"
+          ],
           "github": "https://github.com/aylinmercan-web/food-el-blog",
           "live": "https://food-el-blog-seven.vercel.app/"
         },
@@ -305,7 +406,10 @@
           "name": "Simple Calculator",
           "description": "A calculator built to practice useReducer, supporting the four basic operations plus memory functions.",
           "image": "/screenshots/basit-hesap-makinesi.jpg",
-          "tags": ["react", "usereducer"],
+          "tags": [
+            "react",
+            "usereducer"
+          ],
           "github": "https://github.com/aylinmercan-web/basit-hesap-makinesi",
           "live": "https://basit-hesap-makinesi-chi.vercel.app/"
         }
